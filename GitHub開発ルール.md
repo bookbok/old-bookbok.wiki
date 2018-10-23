@@ -1,5 +1,3 @@
-Welcome to the bookbok wiki!
-
 ### [Pullrequestを使った開発の流れ](https://qiita.com/NAKKA-K/items/072e28c3f3ad7178f3a4) はここを見る
 
 以下は今回の開発時のみのルール(気が付いたことがあれば報告お願いします)
