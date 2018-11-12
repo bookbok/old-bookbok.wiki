@@ -1,10 +1,10 @@
 ## 問題
 
-npmを利用してinstallしたりupgradeしたりする際にpermission deniedと表示されてしまう
+npmを利用してinstallしたりupgradeしたりする際に**permission denied**と表示されてしまう
 
 ## 原因
 
-npmのディレクトリ権限がコマンド実行したユーザーと権限が違うため
+npmのディレクトリ権限がコマンド実行した**ユーザーと権限が違う**ため
 (root権限のディレクトリになっているため、vagrantユーザーでは正常にアクセスできない)
 
 ## 解決策
